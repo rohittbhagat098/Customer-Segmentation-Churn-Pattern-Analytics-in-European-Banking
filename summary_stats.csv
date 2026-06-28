@@ -1,0 +1,2 @@
+total_customers,churn_rate,churned_customers,retained_customers,high_value_churn_rate,high_value_threshold,avg_age,avg_tenure,avg_balance
+10000,20.369999999999997,2037,7963,23.1,133710.358,38.9218,5.0128,76485.889288
